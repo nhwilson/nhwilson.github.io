@@ -14,3 +14,36 @@ csl: ../american-sociological-association.csl
 toc: False
 ---
 
+# Core Concepts in Race and Ethnicity
+
+- Race and ethnicity are important because, empirically, in the modern world they are key anchors for social- and self-identity, *even in the negative, which is to say when they are explicitly disclaimed*.
+
+**Ethnicity** is a the set of cultural values that distinguish members of a group from others, and which typically include at least one of language, dress, shared history, religion, and ancestry, but can include all of them.
+
+**Race** is a special type of ethnicity: it is when that distinction among groups is made according to actual or purported physical characteristics.  Additionally, contemporary understandings of race are also empirically special because they are typically arranged in a strong hierarchy, placing one racial group at the "top" of the hierarchy in terms of status and economic measures.
+
+We also need to distinguish between **prejudice** and **institutional racism** when thinking about race and ethnicity.
+
+## Racialization
+
+**The social construction of race** or **racialization** is a key aspect of the sociological study of race and ethnicity.  This means that sociologists are typically much less interested in the biological "truth" of race than they are in the (very, very large) effects of social categorization in one way or the other.
+
+# Race and Ethnicity in the United States
+
+## Making Whiteness, Making Non-Whiteness
+
+### Whites
+
+### African-Americans
+
+### Latinos
+
+### Asian-Americans
+
+# Global Race and Ethnicity
+
+## The Long Arm of Empire
+
+## Strategies of Minority Management
+
+## Migration
