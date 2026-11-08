@@ -12,3 +12,26 @@ citation-location: margin
 bibliography: ../nick.bib
 csl: ../american-sociological-association.csl
 ---
+
+
+# Sex, Gender, and Identity
+
+**Sex** is the set of biological and anitomical difference distinguishing females from males.
+
+**Gender** is the set of social expectations about behavior regarded as appropriate for the members of each sex.
+
+## The Relationship Between Sex and Gender
+
+
+### Some Challenges to Naturalizing Gender into Sex
+
+# Theories of Gender Inequality
+
+# Women's Position in Society...
+
+## ...In The Workforce
+
+## ...In The Home
+
+## ...In The Developing World
+
