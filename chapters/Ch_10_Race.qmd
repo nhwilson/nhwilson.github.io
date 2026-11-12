@@ -14,31 +14,73 @@ csl: ../american-sociological-association.csl
 toc: False
 ---
 
+From our own experience of socialization and interaction, we know that other people categorize us, and that these social-identities ascribed to us inevitably affect our self-identities. We have also, in the [last unit](../chapters/Ch_9_Inequality.qmd), begun to see how ascriptions of social-identity are themselves structured in macro-contexts. While "class" is one of the most important of these macro-contexts in the contemporary world, it is joined in this unit and [the next one](../chapters/Ch_11_Gender.qmd) by two more ascriptions of social identity that purport to connect much more directly to the material world---our race/ethnicity and our gender.
+
 # Core Concepts in Race and Ethnicity
 
-- Race and ethnicity are important because, empirically, in the modern world they are key anchors for social- and self-identity, *even in the negative, which is to say when they are explicitly disclaimed*.
+While those of us who grew up in the United States are familiar with speaking of "race," sociologically, it is actually a subset of a larger concept, **ethnicity**. Ethnicity describes any set of markers that persistently distinguish one group from another, but typically include cultural distinctions, like what language people speak, how they dress, whether they claim a shared history or ancestry, practice the same religion, or even look similarly compared to others. (Alert readers may note, indeed, that in this context "ethnicity" can be treated as simply the term for whatever marker creates durable in-group/out-group distinction---that is, a marker that is transposed across multiple social settings in time and space.)
 
+::: column-margin
 **Ethnicity** is a the set of cultural values that distinguish members of a group from others, and which typically include at least one of language, dress, shared history, religion, and ancestry, but can include all of them.
+:::
 
-**Race** is a special type of ethnicity: it is when that distinction among groups is made according to actual or purported physical characteristics.  Additionally, contemporary understandings of race are also empirically special because they are typically arranged in a strong hierarchy, placing one racial group at the "top" of the hierarchy in terms of status and economic measures.
+In some instances, many of the primary markers of ethnicity align starkly in a single group, for instance, the [haredi](https://en.wikipedia.org/wiki/Haredi_Judaism), or Ultra-Orthodox, variety of Judaism. In this case, relative to mainstream society, the haredi have a distinctive language (Hebrew), a distinctive religion (particularly a distinctive denomination of Judaism), a distinctive style of dress, as well as cultural traditions celebrating a shared history and ancestry.
 
-We also need to distinguish between **prejudice** and **institutional racism** when thinking about race and ethnicity.
+![A Hasidic Family in Brooklyn. [(Source)](https://en.wikipedia.org/wiki/Haredi_Judaism)](../images/10_Hasidic_Family_Scene.jpeg)
+
+In other instances, meanwhile, ethnic distinctions can depend on far fewer---and far more subtle---markers of group distinction. Consider the Balkans, a region of Southeastern Europe that, for a decade beginning in 1991, were riven by extraordinary ethnic violence after the breakup of Yugoslavia. One fo the regions that saw terrible ethnic conflict in this period was Bosnia and Herzegovnia, which is composed of three main ethnic groups: the Bosniaks, Serbs, and Croats. Each group has its own language, and while the Serbs and Croats practice varieties of Christianity, the Bosniaks are overwhelmingly Muslim. And yet, for all the violence of these ethnic differences, it can literally be difficult for outsides to distinguish one from another, as in the photograph below.
+
+!["Sr. Blanka Jeličić, 55, left, a Croatian-Slavonian music teacher and member of the Sisters of Mercy of St. Vincent de Paul, with her friend and colleague in interfaith cooperation, Šejla Mujić Kevrić, in the city of Livno, Bosnia and Herzegovina." [(Source)](https://www.ncronline.org/news/bosnia-sisters-are-living-interfaith-dialogue)](../images/10_BOSNIA_10.jpg)
+
+In the modern world, one marker of group difference seems to stand out from the others: while it is often the case that ethnic difference happen in the *absence* of a physical dimension of difference, in a special subset, which we call **race**, these distinctions are made specifically on the basis of purported physical characteristics. Additionally, contemporary understandings of race are also empirically special because they are typically arranged in a strong hierarchy, placing one racial group at the "top" of the hierarchy in terms of status and economic measures.
+
+::: column-margin
+**Race** is a special type of ethnicity: it is when that distinction among groups is made according to actual or purported physical characteristics.
+:::
+
+As we will see, race and ethnicity are important in part because they interlock with start social, economic, and cultural inequalities across the world. But in discussing them, we must make two more distinctions. The first concern the level of analysis: racial inequalities can manifest at either the micro- or macro-levels (that is, as inequalities in direct interactions or in patterns that hold across organizations or even societies); and they can be unintentional or intentional. So, at the micro level, we can call **bias** the state where someone persistently acts in a racially- or ethnically-unequal way without being consciously aware of doing so; we can describe **prejudice** as intentional racial or ethnic inequality (were, for whatever reason, a person knows that race or ethnicity is the basis for their behavior inter-personally). At at the macro-level, we can call **institutional discrimination** the condition in which racial inequalities *result* from an organizational or government policy; and **segregation** the condition in which racial inequality is the explicitly stated-goal of said policies.
+
+::: column-margin
+**Bias** is when individuals unintentionally racially or ethnically discriminate. **Prejudice** is when individuals discriminate and are aware of doing so. **Instiutional discrimination** is when the effect of organizational behavior is racially or ethnically unequal, no matter the goal of the organization. **Segregation** is racial or ethnic inequality that is the result of explicit organizational goals.
+:::
 
 ## Racialization
 
-**The social construction of race** or **racialization** is a key aspect of the sociological study of race and ethnicity.  This means that sociologists are typically much less interested in the biological "truth" of race than they are in the (very, very large) effects of social categorization in one way or the other.
+An enormous amount of ink is spilled over trying to get to the natural "truth" of race, which is to say, whether there is "really" are racial differences in, say, athletic ability, self-discipline, propensity to violence, intelligence, or any number of other social-behavioral characteristics. I am unaware of *any* persuasive account of biological causes for racial differences in sociological outcomes, and, in fact, one of the most famous argument *for* racial differences [@herrnsteinBellCurveIntelligence1994], was decisively debunked by a group of sociologists in a volume called *Inequality by Design* [@fischerInequalityDesignCracking1996].
+
+(Among the key arguments against the idea that race and intelligence---as measured by IQ testing---were biologically linked were the observations that, first, within-group differences in intelligence were *much* larger than between-group differences, and, second, that *as a whole* intelligence test results have improved over time. Both of these points negate the idea of a strong association between biological race and intelligence, or at least a link that is as strong or stronger than other influences.)
+
+Rather than worry about the small, controversial, and fragile effects of biological race on social behavior, sociologists are typically much more interested in the effects of socially-constructed racial ascriptions, which they label the process of **racialization** to emphasize its socially-constructed character. From this vantage point, even while racial social-identities have powerful effects, at the same time they *reflect* the interests and structures of society as a whole.
+
+To get an idea of this, consider the [racial categories that have existed on the American Census from 1790 to 2010](https://www.census.gov/data-tools/demo/race/MREAD_1790_2010.html). From 1790 to 1840, the census had three racial categories: "Slaves" or "Slaves and Free Colored Persons", "Free White Males and Females", and "All Other Free Persons." Obviously, this is a society whose structure is dominated by the existence of slavery. (Notably, a category for indigenous people is absent, in spite of their manifest presence throughout the country.) Beginning in 1860, we see the presence of "Indian" and "Chinese"---corresponding to the continued expansion and "settlement" of indigenous people in the Midwest and Western United States, as well as the annexation of the Pacific Coast, which included Chinese economic migrants. It is only in 1930 (then again, permanently in 1970) that we see the first of Hispanic classifications (then called "Mexican"), and the story of the 20th century is largely one of increased variety in all racial categories aside from "White."
 
 # Race and Ethnicity in the United States
 
+It is impossible to empirically encompass *all* of America's racial history in a career or a library, much less a single Unit of an introductory sociology course. So instead, I will confine myself to a few comments revolving around a central theme: that *none* of the central racial categories of race in the United States can be "taken-for-granted," by instead that each (to the extent it *is* coherent) is the result of the confluence of social, economic and cultural processes.
+
+- Before that **racial diversification of the US population**. [Great wikipedia page on it, with graphs](https://en.wikipedia.org/wiki/Historical_racial_and_ethnic_demographics_of_the_United_States)
+
 ## Making Whiteness, Making Non-Whiteness
 
+One central axis of racial understanding in U.S. History has been who counts as "white," and, by extension, who does not.
+
 ### Whites
+
+The category of "white" is not self-evident. This can easily be observed historically. Consider this (highly racist) Ku-Klux-Klan poster from 1924:
+
+Or consider this political cartoon from 1871 in New York City.
+
+Or this one, from 1881.
+
+In each of these cases, you would be forgiven for thinking that the object of racial prejudice was non-white. But in each case, it is a category of person who is considered (at least generally) unproblematically "white" today: Catholics (in the case of the Klan poster), and then Irish people in the case of the second two cartoons.
 
 ### African-Americans
 
 ### Latinos
 
 ### Asian-Americans
+
+## An example of Institutional Racial Hierarchy in the U.S.: School Districts and "The Resegregation of Jeffersion County"
 
 # Global Race and Ethnicity
 
@@ -47,3 +89,5 @@ We also need to distinguish between **prejudice** and **institutional racism** w
 ## Strategies of Minority Management
 
 ## Migration
+
+# Ends of Racial and Ethnic Difference
