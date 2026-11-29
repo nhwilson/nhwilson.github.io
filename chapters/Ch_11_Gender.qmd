@@ -13,25 +13,103 @@ bibliography: ../nick.bib
 csl: ../american-sociological-association.csl
 ---
 
-
 # Sex, Gender, and Identity
 
-**Sex** is the set of biological and anitomical difference distinguishing females from males.
+**Sex** is the set of biological and anatomical differences distinguishing females from males. Here, we typically speak of "males" and "females" to refer to the two modal categories of sex.
 
-**Gender** is the set of social expectations about behavior regarded as appropriate for the members of each sex.
+Sex is usually assessed at birth, and there is a small but noteworthy category—about 1.5% of live births—which cannot be categorized at birth, and about 0.1 or 0.2% of all live births (depending on the study) require specialist attention and gender assignment surgery.
+
+**Gender,** meanwhile, is the set of social expectations about behavior regarded as appropriate for the members of each sex. Here, we speak of "masculine" and "feminine" social expectations, and here, too, there is a substantial "inter-gender" category. That means that while there are some aspects of social life that seem almost purely related to men or women, today a great deal of social activity carries an ambiguous significance. Additionally, as we shall see below, there is significant ambiguity over the nature of inter-gender categories and activities.
+
+Sex and gender are both important because, like race, they form a crucial, salient aspect of your social and self-identity. In other words, a key part of who you think you are, and who other people think you are, relates to the complex interrelationship between sex and gender.
 
 ## The Relationship Between Sex and Gender
 
+But just what is that relationship? The answer to that question is highly controversial in contemporary American society---though somewhat less so among sociologists, as we shall see.
 
-### Some Challenges to Naturalizing Gender into Sex
+At one extreme stand **sociolobiologists**, who argue that biological sex largely *determines* gender and social behaviors related to it. At the other extreme, **radical gender constructionism** makes the opposite argument: that there is absolutely *no* relationship between sex and gender.
+
+Both extremes in this debate marshal evidence for their positions. Sociolobiologists like to point to archaeological evidence showing very early sexual divisions of labor stemming all the way to hunter-gatherer societies; and that hormones and brain activity during stereo-typically masculine or feminine behaviors tend to correlate with biological sex. Radical gender constructionists, meanwhile, emphasize the power of "performing" or "passing" as one gender or another, as well as key limit cases, like when very young children are raised as the opposite gender from their biological sex.
+
+Both extremes, however, also have probably-fatal empirical and intellectual flaws. Sociolobiologists, for instance, cannot account easily for the effect of epigenetic influences---that is, the ways that social and environmental factors become heritable biological features of lines of human descent---on biology, which undermines the idea that biological factors are *a*social determinants of behavior. Likewise, any theory of biological/sexual determinants of gender also has to agree on a biological definition of sex, which is [surprisingly difficult to do](https://kim-hipwell.medium.com/why-gamete-production-does-not-define-sex-ae80eb67c379).
+
+Radical gender constructionism is also deeply flawed. First, in some of its formulations, it exaggerates gender fluidity to the point where ordinary social constraints---those of norms in social settings, coercive social power to impose and enforce gender categories, and organizational forces that make a given gender identity durable---fall by the wayside, leaving one's gender, and even sex, a seemingly-elective matter. In short, radical gender constructionism can ignore core sociological realities of identity formation.
+
+These difficulties in both extreme positions leave almost all sociologists subscribing to some version of the following formulation. Yes, there are biological differences among people, and, usually, some of those tend to correlate to sexual differences between men and women. However, the effect of the *significance* that we attach to those differences is far larger than any effect of the differences themselves.
+
+On this point, consider childbirth and child-rearing. Yes, it is true that only people with particular biological characteristics can conceive and gestate a human, but there is no *inherent* reason that this fact should be the most important in understanding why the lives of men, women, and non-binary people work out like they do, nor is there any *inherent* reason that it should be the most important way to socially categorize either sex or gender.
+
+With that sociological observation made, mainstream American culture *is* oriented around inscribing gender identities onto people from the moment they are born. This can be observed by the way that gendered dress is exhibited very early on in children's lives (typically, it would be unusual to see a male baby dressed in a skirt, but one wouldn't think twice seeing a girl baby dressed this way), as well as how multiple social rituals (most famously, the "gender reveal party") are essentially markers of gendered identity in children.
 
 # Theories of Gender Inequality
 
-# Women's Position in Society...
+Sociological theories of gender tend to address **gender inequality,** or (as we shall see) the way that social outcomes are unequally distributed around gender. They also tend to be focused on debates around how to best address and remediate this inequality.
 
-## ...In The Workforce
+## Functionalism
 
-## ...In The Home
+The most intellectually- and politically-conservative varieties of gender theory is surely **functionalism,** which argues that gender inequality persists today because such division contributes to the overall continuity of society, and that, on a more micro-level, there is a "best-fit" connection between social roles and the underlying dispositions of men and women. For example, Murdock (1949) argued that women are "best suited" to childrearing and housework, and, more recently, conservative social movements like the "Family First" organization emphasize that the purportedly "best" setting for childrearing is a home in which the child's mother stays home, and the father undertakes "masculine" work.
 
-## ...In The Developing World
+## Liberal Feminism
 
+**Liberal Feminism** does not accept that gendered divisions in social life are natural, nor that they contribute to overall social continuity. Instead, liberal feminists believe that such inequalities are the result of gendered discrimination---usually of women---and also believe that the best way to address these inequalities is through social reform. In the United States, these reforms usually follow well-known institutional pathways, such as advocating to pass gender-equality laws---most famously, the failed effort to amend the U.S. Constitution to explicitly protect women's rights **LINK TO ERA AMENDMENT**---and to vigilantly advocate that those laws be enforced through protest, lawsuits, and political pressure. (The term "liberal" in "liberal feminism" reflects both the faith that gender inequality requires only social *reform* and not *revolutionary* change, and that this change is best pursued *within* existing social structures.)
+
+## Radical Feminism
+
+**Radical feminism** differs from liberal feminism in two ways.  First, it believes that society is structured nearly everywhere by **patriarchy**, or the domination of women by men throughout social structure and over time.  Accordingly, second, any response to this domination cannot simply *reform* social structures by piecemeal changes, largely working with existing social structures.  Instead, according to radical feminists, social structures must be fundamentally restructured.
+
+## Black and Intersectional Feminism
+
+Functional theories of gender, as well as liberal and radical feminism, each take for granted (albeit to different extents) that the category of "woman" is self-evident---women know who they are, and by extension, know what their interests are relative to men.  (The theories obviously differ in what they think those interests are, what should be done about inequality, and so on.) 
+
+**Black and intersectional feminism** challenges this idea.  Its origin lies in the observation that many claims being made on behalf of "all women" in fact reflected the interests and perspectives of white, middle and upper class women.  Instead, black and intersectional feminism emphasizes how all identities, and gender in particular, represent complex "intersections" of *all* salient aspects of identity, including race, class, and gender.  And rather than reducing the essence of "womanhood" to any one intersection of these factors, black and intersectional feminists instead emphasize that any social change, and even identification of shared interests across different intersections of social forces, must begin with coalition-building and listening to the needs and desires of different groups of women *before* presuming any shared interests or needs for all women everywhere.
+
+## Postmodern Feminism
+
+Finally, **postmodern feminism** draws no essential connection between sex and gender (here exchoing the radical gender constructionism perspective above) and also sees no essential shared basis for "womanhood" in the first place.  Drawing from theories of langauge and meaning that emphasize the arbitrariness of the connection between a cultural symbol and what it represents, postmodern feminists largely seek to (in their terms) "trouble" the necessary, habitual connections ordinary people make between certain symbols and their supposed underlying "gendered" reality.  Thus, postmodern feminists like to "deconstruct" social phemonena to show, on the one hand, how they enact and reinforce gendered assumptions and categories, and, on the other hand, how these connections between particular phenomena and their purportedly "natual" gender codings are in fact contingent and arbitrary.
+
+# Gendered Social Structures
+
+There are several categories of social structure in which gender is important, both within the United States and globally.
+
+## ...In The Workforce and Education
+
+First, there is evidence of increasing gender parity in educational and workforce outcomes in the U.S. between men and women.
+
+One of the best signs of increasing education and labor-force participation, ironically, is *delayed* marriage.  This is because, all other things being equal, men and women with higher job prospects and better educational opportunities tend to get married later than those that do not share those opportunities.  And since 1960, the median age of marriage in the U.S. has gone from 20 for women and 22 for men to 27 for women and 29 for men in 2010.  The same pattern is evident in the developing world too: in Southeast Asia, for instance, 39% of women born from 1970 to 1989 were married at least once between the ages of 15 and 19; for the cohort born between 1990 and 2000, that number fell to 32.3%.
+
+There are even some places where women's achievement *exceeds* that of men's.  One place is education.  Indeed,
+
+>   At their 27th birthday, 32 percent of women had received a bachelor's degree and higher,compared with 25 percent of men. By their 39th birthday, 40 percent of women held a bachelor's degree and higher, compared with 31 percent of men. Seventy-seven percent of women had at least attended some college by age 39, compared with 67 percent of men. [[Source](https://www.bls.gov/news.release/nlsyth.nr0.htm).]
+
+And historically, women have increased their labor-force participation globally, about 60% of adult women working or looking for work.
+
+![Global Labor Force Participation](../images/11_women_labor_force_global.png)
+
+This is especially notable because, in the U.S., this has taken place while men's participation in the labor force has actually *fallen* since the 1950s, though it remains aboutu 10% higher than women's.
+
+![Men and Women's Labor Force Participation in the US, 1950, 2020](../images/11_men_women_US_labor_force.png)
+
+Additionally, the pay gap between men and women has been narrowing, to just 5% for young workers in the most recent data.
+
+![U.S. Gender Pay Gap, 1982 to 2024](../images/11_gender_pay_gap.png)
+
+## ...In The Home and Gendered Violence
+
+While women have participated more in the labor force than ever before and are increasing their educational achievement, there are two domains where gendered inequality persists.
+
+The first is housework.  Since the 1950s in the United States, a central gendered assumption has been that it is womens's responsibility to maintain a clean and functioning home.  Accordingly, in studies of cohabitation, it has been found that when men and women cohabit, women save men an hour a week of housework, but they themselves do seven hours more housework a week than when living alone.
+
+And this household division of labor can be seen, in its gendered significance, through advertising.  Indeed, a consistent theme in gendered household ads has been womens's responsibility for household chores, the availability of products to make housework easier (thus freeing womens's time for leisure), and the socialization of gendered housework to children.
+
+![Advertisement, Circa 1950s](../images/11_ad_1950s.png)
+
+![Advertisement, Circa 1960s](../images/11_ad_1960s.png)
+
+![Advertisement, Circa 1970s](../images/11_ad_1970s.png)
+
+![Advertisement, Circa 2020s](../images/11_ad_2020s.png)
+
+
+One tragic, continuing gendered inequality is sexual harrassment and violence; unfortunately, women are *much* more likely to experience sexual harrassment and violence than men are.  Sexual harrassment and violence is difficult to measure (not least because of difficulties in clearly defining what behavior constitutes it, and also because both perpetrators and victims often feel shame around it and do not report it enthusiastically).  But the best evidence we have suggest that in the U.S., 1 in 6 women and 1 in 33 men have been subject to "attempted" or "completed" rape.  And likewise, globally, the pattern of differential gendered sexual violence appears to hold: in the below graphic, *every* reporting country (except Iceland) shows the same pattern---that women are more likely than men to be victims of sexual assault.
+
+![Sexual Assault Victimization Rates in Selected Countries, 2022](../images/11_sexual_violence.png)
