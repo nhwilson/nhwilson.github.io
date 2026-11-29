@@ -15,7 +15,7 @@ csl: ../american-sociological-association.csl
 
 # Central Concepts in Deviance and Crime
 
-All societies are governed by norms, and modern societies are characterized by complex internal differentiation. Thus, we encounted the problem of **deviance**, modes of action that do not conform to the norms and values of "most members of society," and when that deviance is codified and enforced by government action, **laws**. As implied by quotation marks around the phrase above, however, there is little consensus on just how extensive consensus around values and norms need to be to constitute deviance or crime.
+All societies are governed by norms, and modern societies are characterized by complex internal differentiation. Thus, we encountered the problem of **deviance**, modes of action that do not conform to the norms and values of "most members of society," and when that deviance is codified and enforced by government action, **laws**. As implied by quotation marks around the phrase above, however, there is little consensus on just how extensive consensus around values and norms need to be to constitute deviance or crime.
 
 # Theories of Deviance and Crime
 

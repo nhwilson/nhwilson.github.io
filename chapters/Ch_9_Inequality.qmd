@@ -69,7 +69,7 @@ The controversial component of class is **lifestyle**. This comprises what peopl
 There is also some evidence that these lifestyle differences extend to cultural taste. Consider the following table, which shows the percentage of respondents who like or dislike classical music according to their "subjective" (i.e., self-assessed) class. As you can see, the appeal of classical music rises with class position, and distaste for it rises as class falls.
 
 |                      | Lower Class | Working Class | Middle Class | Upper Class |
-|:--------------:|:------------:|:------------:|:------------:|:------------:|
+|:--------------------:|:-----------:|:-------------:|:------------:|:-----------:|
 |  Like It Very Much   |     2%      |      37%      |     51%      |     8%      |
 |       Like It        |     4%      |      43%      |     50%      |     3%      |
 |    Mixed Feelings    |     5%      |      42%      |     49%      |     3%      |
