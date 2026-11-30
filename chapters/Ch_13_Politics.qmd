@@ -1,5 +1,5 @@
 ---
-title: "13: Politics"
+title: "Politics"
 format:
   html:
     mainfont: "Source Serif Pro"
@@ -12,3 +12,41 @@ citation-location: margin
 bibliography: ../nick.bib
 csl: ../american-sociological-association.csl
 ---
+
+# Conceptual Background
+
+We call **power** the ability of individual or groups to achieve aims or further their interests.  In some formulations, we extend this understanding to include the phrase "even when others resist," which restricts power to a narrow formulation akin to the meeting of physical forces in a direct contest.  More expansively, however, we can understand power to also include the ability to *constitute* particular identities and social relations.
+
+There is no one definition of power, not because it is poorly understood, but because the choice of a definition is ultimately social; one's definition of power implies a set of social institutions.  Thinking of power as the absence of interference, for instance, means that desinging "free" institutions will mean those that have as *little* interference from power as possible, whereas definitions focused on power as the *capacity* to bring about desired outcomes will be thoroughly invested with power.
+
+Power is rarely exercised as a matter of brute force.  Instead, it is most often **legitimate**, which is to say, justified by widely shared beliefs about its proper exercise.  A relationship of legitimate power is reciprocal; just as it endows one social position with the ability to command others, so to does it create **citizens**, or people not only with common duties (obligations to obey legitimate directives) but also common rights (expectations for the limits of legitimate power).
+
+# From Power to Government
+
+The exercise of power is usually organized into some form of collective decision making.  From the earliest evidence, collective decisions in hunter-gather societies appear to have been participatory or **direct democracy**, in which literally everyone in a society debated and arrived at consensus on major decisions.  Direct democracy is obviously very difficult to scale up to larger social formations, however, so they were replaced in the transition to settled agricultural societies to one or another form of political representation.  In very few cases, this representation was elected or selected by the people, but in the vast majority of cases throughout all of human history, representation was *undesignated*, meaning that people were ruled by **monarchies** or **empires** in which the ruler was chosen by descent or supposed endowment with supernatural powers.
+
+About 250 years ago, however, monarchies and empires began to be supplanted in the global political order by **nation-states**, which combined the organization **the state**---which claimed a monopoly on the legitimate use of force in a given territory---with **the nation**---a cultural formation claiming a unified, common ethnic identity for the people living in a given territory.  Nation-states proved immensely efficient at mobilizing for and fighting wars (much more so than empires and monarchies), and thus, particularly through the convulsions of the First and Second World Wards, monarchies and empires were replaced only recently with a worldwide system of nation-states.
+
+![Patterns of War Over Time](../images/13_war.png)
+
+# Dynamics of Nation-States
+
+In exchange for citizens' willingness to pay for and fight in wards, nation-states endow citizens with a series of rights.  **Civil rights** are legal rights governing the boundaries of legitimate state power; **political rights** involve the ability to choose representatives or even to be representatives in government decision-making; and **social rights** are expectations around state provision of welfare for people, such as healthcare, education, and other social provisions.
+
+The congruence of the state and the nation are not historically given, and there are broadly three pathways to achieve it.
+
+1. Forced assimilation.  In this case, the state enforces cultural homogeneity on the population, by, for example, requiring that education be conducted in a single, national language.
+2. Identity rituals. A state may also "overlay" ethnic differences with newly-invented national rituals to create a sense of shared identity---by, for instance, celebrating military victories or national "sacrifices" in public rituals.
+3. Anticolonialism. A state may identify itself primarily against its prior imperial or monarchical control.  In this case, different cultural and ethnic groups in its territory are bound together by their shared desire (even after it is realized) to be free of external control and to exercise their own sovereignty.
+
+It is worth emphasizing that there is no known instance where "the nation" experienced so deeply by a political community actually existed as it does today from time immemorial; however, it is very common for communities to *claim* that this is the case.
+
+There is, of course, substantial variation in how nation-states are organized.  Some are liberal democracies, others are nondemocratic autocracies, still others violent dictatorships.  It is also the case that many existing nation-states are incompletely integrated---they struggle over claims made by ethnic nationalist minorities within them, up to the point of grappling with calls for independence.
+
+## Revolution and Social Movements
+
+Inevitably, social change produces calls for change in the political order.  This often takes the form of **social movements,** or large groups of people who seek to accomplish, or block, a process of social change.  Most often, social movements seek to *reform* a social order, but in exceptional cases, they can escalate to calls for **revolution,** or the violent overthrow of the political *and* social order, and the reconstruction of society according to a supposedly-improved plan.
+
+Why do social movements emerge?  One explanation (descended from Karl Marx) argues that this is because there are inherent tensions in the patterns of social development, and over time, they become intolerable **structural contradictions**.  These may be fueled (as for Marx) by *absolute* social inequalities, or may emerge from the experience of *relative* social deprivation by some groups in society.  In other cases, as noted above, social movements may emerge not to effectuate a social change, but instead to inhibit them; in this case social movements may seek to *restore* an (often imagined) "better time" before what they perceive to be a negative social change took hold.
+
+For any social movement to be successful, it requires several things.  One is **structural opportunity**, which is to say, the existence of "pockets" in the social order, away from state power, where they can effectively develop and organize.  Another is simply **people and resources** for organization; social movements must train and sustain personnel, and need places and resources to do do.  And a third is at least minimal **collective goals**; to gather people and resources, social movements often must cast their mobilizing net widely *across* many different social constituencies, but to persist, they need a *shared* vision of what they are trying to accomplish.  Those two dynamics are often at loggerheads in the history of social movements.
