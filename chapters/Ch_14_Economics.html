@@ -7,7 +7,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title>14: Economics – Stony Brook University SOC 105</title>
+<title>Economics – Stony Brook University SOC 105</title>
 <style>
 /* Default styles provided by pandoc.
 ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
@@ -26,7 +26,26 @@ ul.task-list li input[type="checkbox"] {
   margin: 0 0.8em 0.2em -1em; /* quarto-specific, see https://github.com/quarto-dev/quarto-cli/issues/4556 */ 
   vertical-align: middle;
 }
-</style>
+/* CSS for citations */
+div.csl-bib-body { }
+div.csl-entry {
+  clear: both;
+}
+.hanging-indent div.csl-entry {
+  margin-left:2em;
+  text-indent:-2em;
+}
+div.csl-left-margin {
+  min-width:2em;
+  float:left;
+}
+div.csl-right-inline {
+  margin-left:2em;
+  padding-left:1em;
+}
+div.csl-indent {
+  margin-left: 2em;
+}</style>
 
 
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
@@ -46,7 +65,7 @@ ul.task-list li input[type="checkbox"] {
 <link href="../site_libs/quarto-html/quarto-syntax-highlighting-63b5708e65d6cd79cd7618c58d0c21e7.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-b6254ef5f9e16fb3956bb4609d974270.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../site_libs/bootstrap/bootstrap-d3ad9162cbcad28b702b2fcac2cd0888.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -84,6 +103,35 @@ gtag('js', new Date());
 gtag('config', 'G-1F9ZPDGGE0', { 'anonymize_ip': true});
 </script>
 
+  <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@4/tex-chtml.js" type="text/javascript"></script>
+
+<script type="text/javascript">
+const typesetMath = (el) => {
+  if (window.MathJax) {
+    // MathJax Typeset
+    window.MathJax.typeset([el]);
+  } else if (window.katex) {
+    // KaTeX Render
+    var mathElements = el.getElementsByClassName("math");
+    var macros = [];
+    for (var i = 0; i < mathElements.length; i++) {
+      var texText = mathElements[i].firstChild;
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
+        window.katex.render(texText.data, mathElements[i], {
+          displayMode: mathElements[i].classList.contains('display'),
+          throwOnError: false,
+          macros: macros,
+          fleqn: false
+        });
+      }
+    }
+  }
+}
+window.Quarto = {
+  typesetMath
+};
+</script>
 
 <link rel="stylesheet" href="../styles.css">
 </head>
@@ -181,7 +229,7 @@ gtag('config', 'G-1F9ZPDGGE0', { 'anonymize_ip': true});
   </li>  
         <li>
     <a class="dropdown-item" href="../chapters/Ch_14_Economics.html">
- <span class="dropdown-text">14: Economics</span></a>
+ <span class="dropdown-text">Economics</span></a>
   </li>  
         <li>
     <a class="dropdown-item" href="../chapters/Ch_15_Environment.html">
@@ -210,14 +258,35 @@ gtag('config', 'G-1F9ZPDGGE0', { 'anonymize_ip': true});
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        
-    <div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="Ch_14_Economics.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></div>
+        <nav id="TOC" role="doc-toc" aria-labelledby="toc-title" class="toc-active">
+    <h2 id="toc-title">On this page</h2>
+   
+  <ul>
+  <li><a href="#core-concepts-in-work-and-economic-life" id="toc-core-concepts-in-work-and-economic-life" class="nav-link active" data-scroll-target="#core-concepts-in-work-and-economic-life">Core Concepts in Work and Economic Life</a></li>
+  <li><a href="#a-very-brief-history-of-work-and-economic-life" id="toc-a-very-brief-history-of-work-and-economic-life" class="nav-link" data-scroll-target="#a-very-brief-history-of-work-and-economic-life">A (Very) Brief History of Work and Economic Life</a></li>
+  <li><a href="#capitalism-and-markets" id="toc-capitalism-and-markets" class="nav-link" data-scroll-target="#capitalism-and-markets">Capitalism and Markets</a>
+  <ul class="collapse">
+  <li><a href="#from-fordism-to-post-fordism" id="toc-from-fordism-to-post-fordism" class="nav-link" data-scroll-target="#from-fordism-to-post-fordism">From Fordism to Post-Fordism</a></li>
+  <li><a href="#the-consumers-point-of-view" id="toc-the-consumers-point-of-view" class="nav-link" data-scroll-target="#the-consumers-point-of-view">The Consumer’s Point of View</a></li>
+  <li><a href="#the-workers-point-of-view" id="toc-the-workers-point-of-view" class="nav-link" data-scroll-target="#the-workers-point-of-view">The Worker’s Point of View</a></li>
+  <li><a href="#limits-of-capitalism-and-markets" id="toc-limits-of-capitalism-and-markets" class="nav-link" data-scroll-target="#limits-of-capitalism-and-markets">Limits of Capitalism and Markets</a></li>
+  </ul></li>
+  <li><a href="#the-workforce-and-capitalism-today" id="toc-the-workforce-and-capitalism-today" class="nav-link" data-scroll-target="#the-workforce-and-capitalism-today">The Workforce and Capitalism Today</a>
+  <ul class="collapse">
+  <li><a href="#post-fordist-work" id="toc-post-fordist-work" class="nav-link" data-scroll-target="#post-fordist-work">Post-Fordist Work</a></li>
+  <li><a href="#corporate-concentration" id="toc-corporate-concentration" class="nav-link" data-scroll-target="#corporate-concentration">Corporate Concentration</a></li>
+  <li><a href="#union-activity" id="toc-union-activity" class="nav-link" data-scroll-target="#union-activity">Union Activity</a></li>
+  </ul></li>
+  <li><a href="#thefuture" id="toc-thefuture" class="nav-link" data-scroll-target="#thefuture">The…Future?</a></li>
+  </ul>
+<div class="quarto-alternate-formats"><h2>Other Formats</h2><ul><li><a href="Ch_14_Economics.pdf"><i class="bi bi-file-pdf"></i>PDF</a></li></ul></div></nav>
+    </div>
 <!-- main -->
-<main class="content" id="quarto-document-content" tabindex="-1">
+<main class="content page-columns page-full" id="quarto-document-content" tabindex="-1">
 
 <header id="title-block-header" class="quarto-title-block default">
 <div class="quarto-title">
-<h1 class="title">14: Economics</h1>
+<h1 class="title">Economics</h1>
 </div>
 
 
@@ -234,7 +303,105 @@ gtag('config', 'G-1F9ZPDGGE0', { 'anonymize_ip': true});
 </header>
 
 
+<section id="core-concepts-in-work-and-economic-life" class="level1">
+<h1>Core Concepts in Work and Economic Life</h1>
+<p>We begin with a tension in the concept of <strong>work</strong>, or the carrying out of tasks that require the expenditure of mental and physical effort. At its most capacious, this concept can encompass <em>any</em> activity that takes effort, but this is unsatisfactory to many social scientists, who wish to add the sense of work as being <em>oriented</em> towards some social good, usually the production of the goods and services necessary to collective survival. We can still see the echoes of this tension today, in disputes over whether, say, “art for art’s sake” “counts” as “real work,” compared to purportedly more “valuable” pursuits.</p>
+<p>Whatever definition of work we use, <strong>the economy</strong> is essentially how “work” is organized; it is the social system for distributing the products of work to people who want or need them.</p>
+<p>And in contemporary societies, a key social position related to the economy is a person’s <strong>occupation</strong>, or the paid employment they regularly undertake to produce goods or services.</p>
+</section>
+<section id="a-very-brief-history-of-work-and-economic-life" class="level1">
+<h1>A (Very) Brief History of Work and Economic Life</h1>
+<p>A 10,000-foot view of the history of work and economic life begins with two universal features of human economic organization. The first is a <strong>division of labor</strong>, or how people tend to <em>specialize</em> their occupations, and how those specialized occupations are combined into an interdependent system of production. The second is the application of <strong>technology</strong> to nature. Technology can be summarized as how humans apply knowledge to the material world, and the things that they use to effectuate those applications.</p>
+<p>From this vantage point, and again very broadly speaking, the history of human work and economic life is the story of an increasingly specialized and extensive division of labor, and increasingly sophisticated technological interventions into nature. As the worldwide human population grew and the division of labor became more sophisticated, <strong>trade</strong>, or the exchange of goods among different societies, became an increasingly important element of economic life.</p>
+<p>Until about 400 years ago, the modal economic formation in human society was <strong>subsistence production</strong>, meaning the production of almost all goods necessary for survival in relatively small economic units, supplemented by trade for highly-transportable necessities (salt, for example) or luxury goods. Between 300 and 400 years ago, however, there was explosive growth of <strong>industrial manufacturing</strong>, which means the production of goods via concentrated, and highly specialized, labor, and the trading of such goods for the goods and services necessary to live.</p>
+<p>The extreme specialization that went along with industrial manufacturing begged the question of how goods should be distributed across a complex division of labor. (That is, if people <em>must</em> exchange goods with one another to survive, how should that exchange take place?) At one extreme, <strong>command economies</strong> make distributional decisions according to some centralized mechanism, such as a goverment board which decides where goods should be allocated. At another extreme, which is the more common organization today, <strong>market economies</strong> organize economic life around the price that producers charge for a service and what consumers are willing to pay for it. Under market economies, both goods and services <em>and</em> labor are treated as <strong>commodities</strong>, or exchangeable units of economic value created for sale in a market.</p>
+</section>
+<section id="capitalism-and-markets" class="level1">
+<h1>Capitalism and Markets</h1>
+<p>There are two broad views of the nature of capitalism. The first, which is more common in mainstream American society, says that capitalism is a form of the <strong>market economy</strong>, or an organizational of economic life in which the production and distribution of goods and services is governed fundamentally by the price that consumers are willing to pay for it, and the price that producers are willing to sell it for.</p>
+<p>In a somewhat less common view, Karl Marx summarized the operation of capitalism in the equation <span class="math inline">\(M = M'\)</span>, which simply meant <span class="math inline">\(Money = Money + interest\)</span>. For Marx, the essence of capitalism was thus a group of people who had money seeking places to lend that money where it would earn interest, irrespective of what was actually being done.</p>
+<p>These two views of capitalism actually converge a great deal in their basic outlooks, but diverge considerably over their view of capitalism’s stability. Those committed to a market economy perspective think that, when markets are functioning well, they are the most efficient ways of allocating labor power and investment resources that we know of. By contrast, Marx thought that capitalism’s accrual of interest concealed social exploitation which was immoral, unfair, and made society as whole more divided and less stable over time.</p>
+<section id="from-fordism-to-post-fordism" class="level2">
+<h2 class="anchored" data-anchor-id="from-fordism-to-post-fordism">From Fordism to Post-Fordism</h2>
+<p>Regardless of one’s stance on the above issues, there has been an important shift in the last few decades within market economies. This can best be summarized as the shift from Fordism to post-Fordism.</p>
+<p><strong>Fordism</strong> is the form of commodity production that is oriented around the standardization of factory-produced, homogenous goods. It is named for Henry Ford, and his famous, ruthless eye for efficient production. In stead of producing goods in a bespoke manner, where a single or very few highly-trained workers construct an entire sophisticated commodity like a car, Ford realized that, for high-demand goods, it was far more profitable to break the production into innumerable small steps, which would be more easily accomplished by less-skilled workers, and which would vastly decrease the cost of goods. The result was the mass-production of standardized commodities, and the consolidation of production into large firms that controlled production from raw materials to a finished product. As Ford famously <a href="https://www.thejamesmadisonmuseum.net/single-post/any-color-the-customer-wants-as-long-as-it-s-black-henry-ford">put it</a>, “A customer can have a car painted any color they want, so long as it’s black.”</p>
+<p><strong>Post-fordism,</strong> meanwhile, is a system of market-commodity production that emphasizes much greater flexibility and customization than Fordism. Post-fordist companies tend to have many few workers, and emphasize the nible customization of commodities, within relatively strict boundaries. If the key example of Fordism was the mass-produced <a href="https://en.wikipedia.org/wiki/Ford_Model_T">Model-T</a>, the key example of post-fordist production is probably Apple’s iPhone. After all, Apple does not actually <em>make</em> the iPhone—it contracts with other companies to realize its designs. And instead of portraying the iPhone as a boring element necessary for everyday life, it emphasize it as a distinctive marker of individuality.</p>
+<p>This kind of post-Fordist economic organization is facilitated by an increasingly specialized global division of labor. A hidden force here is the power of <strong>standardization,</strong> or the coordination of technological frameworks for facilitate inter-operation of goods and services. Consider the lowly <a href="https://en.wikipedia.org/wiki/ISO_668">shipping container</a>, which you can see everywhere from large cargo ships to trains to trucks delivering food to the dining halls here on campus. In a post-Fordist world, it doesn’t matter <em>what</em> you are shipping in these containers—it could be furniture, electronics, food, advanced technology, weapons, anything!—but what matters is that all of that variation can be efficiently broken into pieces for transporation and delivery.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/14_the_box.png" class="img-fluid figure-img"></p>
+<figcaption>The Mighty Shipping Container</figcaption>
+</figure>
+</div>
+</section>
+<section id="the-consumers-point-of-view" class="level2">
+<h2 class="anchored" data-anchor-id="the-consumers-point-of-view">The Consumer’s Point of View</h2>
+<p>A sociological view of economic life must consider both the perspective of consumers and workers.</p>
+<p>From the consumer’s standpoint, capitalism means that all goods and services must have a <strong>price</strong>, or the amount of money that a consumer will pay, and that a producer will charge, for something.</p>
+<p>How prices are set is a core question of economic theory. Classically, prices resulted from the equilibrium of supply and demand: as there was more demand for the same amount of goods, their price would rise; and as more of that good was produced given a stable demand, their price would fall. (To go further, in classical economics these shifts in supply and demand also create incentives for producers to make more of something if it is in high demand, and for consumers to perhaps choose a cheaper alternative product if the price of a good is too high.)</p>
+<p>Today, however, economists generally think that prices are set by complex intersections of economic, social, and psychological forces, and really just mean “whatever people are willing to pay” for a good or service. Consequently, many consumer products have extremely large gaps between what they cost to produce and their market price (this gap is a company’s “profit margin”). For instance, in 2014, “Beats By Dre” headphones (which sound like trash) <a href="https://archive.nytimes.com/dealbook.nytimes.com/2014/05/08/apple-said-to-be-in-talks-to-buy-beats-for-3-2-billion/?_php=true&amp;_type=blogs&amp;_php=true&amp;_type=blogs&amp;_r=2&amp;">cost</a> between $100 and $200 to make, but only $14 to produce.</p>
+<p>There is another function to the price mechanisms for consumers. Because our incentive is to only look at what something costs to us, and because other information about a good’s production tends to be obscured, we often have very little knowledge of the kinds of labor (or exploitation, human and environmental) that went into the products we consume.</p>
+</section>
+<section id="the-workers-point-of-view" class="level2">
+<h2 class="anchored" data-anchor-id="the-workers-point-of-view">The Worker’s Point of View</h2>
+<p>If you are a worker, you have a very special relationship to capitalism: you sell your labor as a <strong>commodity,</strong> which is to say, something that is produced specifically for sale on a market. By consequence, your labor has a price that people are willing to pay for it, just like any other commodity, and the differences in this price often determine a great deal of what people choose to do with their lives—we all have had conversations with family members, for instance, about the relative value of this or that college major in terms of its later “earning power.”</p>
+<p>This compensation, of course, can take various forms. Most formally, it is a <strong>salary</strong>, which is to say compensation paid to a worker regardless of the specific time they spend on a given task. Or it can be a <strong>wage</strong>, which is compensation for specific periods of time spent working. Or (more commonly in today’s economy; see below) it can be <strong>contractual labor,</strong> which attaches compensation to the execution of a specific task, usually as a flat fee.</p>
+<p>(You can see all these forms of compensation in the delivery of education in the contemporary university. I am a salaried employee, and teaching is only one of about 450 different things I am expected to do. The teachning assistants, meanwhile, are effectively wage employees, since their compensation is tied to delivery of no more that 50% of their total time spent on teachning. And an increasing number of instructors are contractual laborers, called “lecturers” at SBU, who are paid a flat fee for each course they teach. For students, each has its benefits and drawbacks in terms of the quality of education delivered.)</p>
+</section>
+<section id="limits-of-capitalism-and-markets" class="level2">
+<h2 class="anchored" data-anchor-id="limits-of-capitalism-and-markets">Limits of Capitalism and Markets</h2>
+<p>The mechanism of price-setting in markets has definitive limits. These limits exist because markets are ultimate social constructions—they depend on the fiction that people enter into them freely, and can choose to pay a particular price or not for a given good.</p>
+<p>Tragically, however, there are multiple examples of when this logic breaks down. Consider, as one example, a famine. To a starving person, <em>any</em> food is virtually “priceless,” insofar as that person must pay <em>any</em> price to continue to live. Or consider emergency medical care: if you will die in the absence of intervention, you will give everything you have to receive care, and you literally cannot “shop around” for a better price.</p>
+<p>This encounter with the limits of markets is one of the great tensions in society today. For one thing, it creates “perverse incentives” for people to pursue less expensive courses of action in the short term that make their lives far worse in the long term and end up costing society as a whole a great deal more. For instance, people put off preventive medical care because they lack health insurance (and the direct cost of medical treatment can be exorbitant), which can lead to expensive emergency care that generates either statospheric medical debt or high costs that must be socialized. And for another thing, it creates morally-intolerable conditions in which suffering is generated by the very operation of the market. And for yet another thing, historically, markets left to pure competition are well-known to tend to <strong>monopoly</strong>, or the domination of the market by one or a few large firms that stifle competition, over time.</p>
+<p>It is because of these tensions that most actually-existing market economies are absolutely not “pure” markets, but rather composites of market mechanisms with regulations of various intensities.</p>
+</section>
+</section>
+<section id="the-workforce-and-capitalism-today" class="level1 page-columns page-full">
+<h1>The Workforce and Capitalism Today</h1>
+<p>There are at least three noteworthy features of capitalism today.</p>
+<section id="post-fordist-work" class="level2">
+<h2 class="anchored" data-anchor-id="post-fordist-work">Post-Fordist Work</h2>
+<p>As noted above, economic life has shifted from Fordist production organization to post-Fordist. For workers, this has several consequences. One is <strong>casualization</strong> of employment: as firms shift to just-in-time production and pivoting from one kind of production to another, they tend to hire fewer workers directly, and employ those they do hire for less time. By consequence, workers tend to work for many more companies over their careers as “contract” workers, which usually also means that they do not receive benefits of formal employment with the companies (like health insurance or paid vacation). Likewise, post-Fordist companies are much more likely to <strong>outsource</strong> key production functions to other companies—which is to say, to enter into production contracts with other firms rather than directly handling the whole production of a good in-house. This means contracting firms directly control the labor conditions of employees that may be “working for” a well-known company, and those contracting firms have every incentive to keep labor costs as low as possible—meaning that they pay the lowest wages they can with the fewest employment “perks” possible.</p>
+<p>Together, these forces have driven substantial numbers of people into the “gig” economy—where they don’t really have formal employment in a traditional sense, but look like independent contractors working for sometimes multiple different services. Think of delivery drivers—whereas a single restaurant might have had one driver in past times, today, a single delivery worker might serve dozens or even hundreds of restaurants via doordash, grubhub, or another ordering platform.</p>
+</section>
+<section id="corporate-concentration" class="level2 page-columns page-full">
+<h2 class="anchored" data-anchor-id="corporate-concentration">Corporate Concentration</h2>
+<p>Even if corporations may outsource functions in a post-Fordist world, they still can grow quite large. Today, the largest corporations in the world by their total estimated value (“Market Capitalization”) are larger than the total economic production of many states. Apple, the most valuable company in the world, is <a href="https://companiesmarketcap.com/">estimated</a> to be worth about 5.15 <em>Trillion</em> USD, which means that <a href="https://en.wikipedia.org/wiki/List_of_countries_by_GDP_(nominal)">only the U.S., China, and Germany</a> have larger <em>Gross Domestic Products</em>.<a href="#fn1" class="footnote-ref" id="fnref1" role="doc-noteref"><sup>1</sup></a> And corporations are overhwhelmingly <a href="https://en.wikipedia.org/wiki/Fortune_Global_500">geographically concentrated</a> in the U.S., Western Europe, and China and Japan.</p>
+<div class="no-row-height column-margin column-container"><div id="fn1"><p><sup>1</sup>&nbsp;Yes, this is cheating, since gross domestic product is a measure of <em>yearly</em> economic production, and market capitalization is the <em>total value</em> of a company. If you compute the list by <a href="https://en.wikipedia.org/wiki/List_of_largest_companies_by_revenue">annual revenue</a>, the leader is Amazon at 717 Billion USD, which still makes it the world’s 26th largest economy.</p></div></div></section>
+<section id="union-activity" class="level2">
+<h2 class="anchored" data-anchor-id="union-activity">Union Activity</h2>
+<p>Historically, one important counterweight to such concentrated corporate power has been <strong>labor unions</strong>, which are social organizations oriented composed of workers in a given economic sector, and oriented around advocating for better working conditions and higher wages. Historically, labor union health was marked by one of their key activities, <strong>strikes</strong>, in which workers refuse to do their jobs to exert economic pressure on a corporation to meet the workers’ demands. The more powerful unions thought themselves to be, the more frequently they would call strikes.</p>
+<p>However, as can be seen in the figure below, labor activity is near all-time recorded lows, due to a variety of factors. One of the most important is government hostility to labor organizing, and an easing of restrictions on “union-busting,” or corporate activity designed to quash the organization of unions in the first place.</p>
+<div class="quarto-figure quarto-figure-center">
+<figure class="figure">
+<p><img src="../images/14_unions.png" class="img-fluid figure-img"></p>
+<figcaption>Union Activity in the U.S., 1881-2022</figcaption>
+</figure>
+</div>
+</section>
+</section>
+<section id="thefuture" class="level1 page-columns page-full">
+<h1>The…Future?</h1>
+<p>There are so many factors at play in the contemporary market economy, and its relationship to both workers and changing technology, that is is impossible to predict exactly what the future holds. However, it <em>is</em> possible to identify some key tensions in our current economic moment.</p>
+<p>One of the most important involves the relationship between technological change, labor productivity, and economic growth. To speak very broadly—and crib from <span class="citation" data-cites="gordonRiseFallAmerican2016">Gordon (<a href="#ref-gordonRiseFallAmerican2016" role="doc-biblioref">2016</a>)</span>—the early party of the 20th Century saw stupendous technological change. To take just one example, the invention and diffusion of the electric light took place. This may not <em>seem</em> like much, but it contributed enormously to economic growth, primarily because it allowed labor to be much more productive. (The is a complicated way of saying: “electric lights meant that people could easily and cheaply see at night, so they could work longer hours more predictably, and get more stuff done.”) Or to take a more recent example: we can now communicate basically-instantly with anyone anywhere in the world. This means that all the “dead time” that it would take to send a slower form of communication and wait for a response, or even to <em>travel</em> and go see the other person, can now be taken up doing other work. If you pool these many technological labor-saving and labor-multiplying innovations together, you get a <em>gigantic</em> economic boom, and that boom (and its diffusion across the world) has largely been the economic story of the 20th Century.</p>
+<div class="no-row-height column-margin column-container"><div id="ref-gordonRiseFallAmerican2016" class="csl-entry" role="listitem">
+Gordon, Robert J. 2016. <em>The <span>Rise</span> and <span>Fall</span> of <span>American Growth</span>: <span>The U</span>.<span>S</span>. <span>Standard</span> of <span>Living</span> Since the <span>Civil War</span></em>. 1st Edition. Princeton Oxford: Princeton University Press.
+</div></div><p>But that pace of technological innovation has been slowing down. The last great wave of such innovation, the internet, is now 30 or more years old, and there have been no similar labor-saving or productivity-multiplying innovations, much less a large cluster of them.</p>
+<p>From the vantage point of our collective economic future, that is the nature of tension around “AI”,<a href="#fn2" class="footnote-ref" id="fnref2" role="doc-noteref"><sup>2</sup></a> and especially it’s wide-scale deployment across the economy seemingly no matter the consequences. Evangelists, especially those with equity in companies near an Initial Public Offering,<a href="#fn3" class="footnote-ref" id="fnref3" role="doc-noteref"><sup>3</sup></a> very badly want LLMs, and various forms of general human automation, to be the Next Big Thing, and are doing literally everything they can to convince us that such technologies will have effects on productivity <em>even bigger than</em> the cluster of technologies that generated the 20th Century economic boom.</p>
+<div class="no-row-height column-margin column-container"><div id="fn2"><p><sup>2</sup>&nbsp;I hate this term, because there are many different technologies in play, and many of them aren’t really related to one another. I much prefer the terms “machine learning” or “complex statistical modeling,” because that’s much closer to describing the actual technologies, and it deflates the stupid mystique attached to them. But here we are. “Artificial intelligence.” Ewww.</p></div><div id="fn3"><p><sup>3</sup>&nbsp;This is where a private start-up finally sells its shares to the public. This is important to people working for the companies because they’re often paid in “equity” in the company—ownership shares in the company—and usually cannot sell those shares until it is taken public.</p></div></div><p>Right now, it is <em>far</em> from clear that this is actually what is taking place. It is impossible to summarize everything happening now, so scattered observations must suffice.</p>
+<ul>
+<li>The best evidence we have now is that AI and LLMs are getting integrated in the economy, and especially in places like education and knowledge-work, where their capability to produce passable output can indeed automate some hum-drum work of being a programmer, academic, or consultant.<br>
+</li>
+<li>Direct evidence of productivity gains is very hard to actually find, and about equal amounts of time right now are spent with fixing things that AI has broken, or correcting its output, as it actually contributes on its own (so productivity gains zero out).</li>
+<li>Many of the most productive applications of AI lie in robotics (and particularly the development of “general” robots that can perform household tasks, care work, and light industrial work with minimal reconfiguration and guidance), but examples of their successful deployment, and especially their cost-competitive deployment, are few and far between.</li>
+<li>There are now reports of LLMs making scientific advances, but they are difficult to verify independently, and those that are announced by AI labs often turn out to be exaggerated.</li>
+<li>Almost all AI products, and especially “frontier” models, are being offered to consumers right now at heavily-subsidized costs, and integrated into traditional tech products (like search) in order to generate more-engaged consumer data for advertisements.</li>
+<li>There is increasing evidence of a multitude of negative psychological effects from heavy LLM use. It almost completely disrupts your ability to learn—that is, people do not retain skills done for them and explained by LLMs—and has been shown to induce forms of psychosis and parasocial bonding when relied on for emotional and relationship advice.</li>
+</ul>
 
+
+
+</section>
 
 
 </main> <!-- /main -->
